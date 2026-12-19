@@ -49,6 +49,10 @@ jobs:
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
         with:
           client-id: ${{ secrets.HOUSEKEEPER_CLIENT_ID }}
+          # Without these the token inherits every permission of the
+          # installation; grant only what the next step uses.
+          permission-contents: write # create the branch and commit READMEs
+          permission-pull-requests: write # open the documentation PR
 
       - name: Create PR for Documentation
         if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main'
