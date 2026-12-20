@@ -39,7 +39,7 @@ jobs:
           base-path-to-templates: "./src"
           generate-docs: "true"
           # renovate: datasource=npm depName=@devcontainers/cli
-          devcontainer-cli-version: "0.92.0"
+          devcontainer-cli-version: "0.93.0"
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
