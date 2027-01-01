@@ -1,4 +1,4 @@
-FROM ghcr.io/bare-devcontainer/debian:trixie@sha256:2c1cac6bf04970776a82fce9771dca649a99305435f4d08d877ff2f2826b4cee
+FROM ghcr.io/bare-devcontainer/debian:trixie@sha256:f65ec0ebc669c39ec698b723e9efcdc180d70dad38a0c739eeca2254a740b08d
 
 USER root
 
